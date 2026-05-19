@@ -1,0 +1,6 @@
+Dans la page index.html,ou la page d'acceuil si vous préférez, que vous venez de voir.J'ai utilisé
+plusieurs balise pour avoir ce rendu.Premièrement, j'ai utilisé la balise <h1> pour faire le titre,
+puis la balise <p> pour pouvoir écrire le paragraph.J'ai ensuite utilisé une balise <h2> pour faire
+le deuxième titre, celui de liste des compétences puis une balise <h3> pour chacune des prochains
+grand titres.Ensuite pour chacun de ces titres j'ai fais une liste avec la balise <ul> et <li>.Et
+pour finir la balise <a> pour mettre le lien vers cette page ci.
